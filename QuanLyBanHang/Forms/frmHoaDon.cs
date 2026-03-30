@@ -1,5 +1,6 @@
 ﻿using ClosedXML.Excel;
 using QuanLyBanHang.Data;
+using QuanLyBanHang.Reports;
 using System;
 using System.Collections.Generic;
 using System.ComponentModel;
@@ -211,6 +212,25 @@ namespace QuanLyBanHang.Forms
                 {
                     MessageBox.Show(ex.Message, "Lỗi", MessageBoxButtons.OK, MessageBoxIcon.Exclamation);
                 }
+            }
+        }
+
+        private void frmHoaDon_Click(object sender, EventArgs e)
+        {
+            // 1. Kiểm tra xem đã chọn dòng nào trên bảng chưa
+            if (dataGridView.CurrentRow != null)
+            {
+                // 2. Lấy ID từ cột "ID" của dòng đang chọn
+                // Lưu ý: Thay "ID" bằng đúng tên cột mã hóa đơn của bạn
+                int ma = Convert.ToInt32(dataGridView.CurrentRow.Cells["ID"].Value.ToString());
+
+                // 3. Mở form In và truyền mã thật (ma) vào, không để nó mặc định là 0 nữa
+                frmInHoaDon formIn = new frmInHoaDon(ma);
+                formIn.ShowDialog();
+            }
+            else
+            {
+                MessageBox.Show("Vui lòng chọn 1 hóa đơn để in!");
             }
         }
     }

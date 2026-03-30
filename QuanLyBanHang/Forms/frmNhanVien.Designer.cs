@@ -58,6 +58,7 @@
             DiaChi = new DataGridViewTextBoxColumn();
             TenDangNhap = new DataGridViewTextBoxColumn();
             QuyenHan = new DataGridViewTextBoxColumn();
+            helpProvider1 = new HelpProvider();
             groupBox1.SuspendLayout();
             groupBox2.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)dataGridView).BeginInit();
@@ -185,8 +186,11 @@
             // 
             // btnThem
             // 
+            helpProvider1.SetHelpKeyword(btnThem, "#them");
+            helpProvider1.SetHelpNavigator(btnThem, HelpNavigator.Topic);
             btnThem.Location = new Point(682, 30);
             btnThem.Name = "btnThem";
+            helpProvider1.SetShowHelp(btnThem, true);
             btnThem.Size = new Size(94, 29);
             btnThem.TabIndex = 15;
             btnThem.Text = "Thêm";
@@ -355,6 +359,10 @@
             QuyenHan.MinimumWidth = 6;
             QuyenHan.Name = "QuyenHan";
             // 
+            // helpProvider1
+            // 
+            helpProvider1.HelpNamespace = "E:\\LTQL\\BoSung\\nhanvien.html";
+            // 
             // frmNhanVien
             // 
             AutoScaleDimensions = new SizeF(8F, 20F);
@@ -404,5 +412,6 @@
         private DataGridViewTextBoxColumn TenDangNhap;
         private DataGridViewTextBoxColumn QuyenHan;
         private ComboBox cboQuyenHan;
+        private HelpProvider helpProvider1;
     }
 }

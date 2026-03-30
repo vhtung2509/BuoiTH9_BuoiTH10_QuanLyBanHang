@@ -218,6 +218,7 @@
             Name = "frmHoaDon";
             Text = "Hóa đơn";
             Load += frmHoaDon_Load;
+            Click += frmHoaDon_Click;
             groupBox1.ResumeLayout(false);
             ((System.ComponentModel.ISupportInitialize)dataGridView).EndInit();
             ResumeLayout(false);

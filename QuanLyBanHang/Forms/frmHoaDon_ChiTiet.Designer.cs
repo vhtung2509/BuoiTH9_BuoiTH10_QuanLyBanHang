@@ -170,6 +170,7 @@
             // numSoLuongBan
             // 
             numSoLuongBan.Location = new Point(523, 76);
+            numSoLuongBan.Maximum = new decimal(new int[] { 1000, 0, 0, 0 });
             numSoLuongBan.Name = "numSoLuongBan";
             numSoLuongBan.Size = new Size(150, 27);
             numSoLuongBan.TabIndex = 5;
@@ -177,6 +178,7 @@
             // numDonGiaBan
             // 
             numDonGiaBan.Location = new Point(295, 76);
+            numDonGiaBan.Maximum = new decimal(new int[] { 100000000, 0, 0, 0 });
             numDonGiaBan.Name = "numDonGiaBan";
             numDonGiaBan.Size = new Size(150, 27);
             numDonGiaBan.TabIndex = 4;
